@@ -50,6 +50,19 @@ Optional finish: on the RIGHT warning tab, click **Clean a copy** → the cleane
 - The Calculator and the pop-up only appear in **Adobe Reader**; Edge/Chrome's built-in viewer won't run them. The phishing page shows everywhere.
 - Your antivirus may flag these on download — that's expected, and a good talking point ("even these inert samples look dangerous").
 
+## Sharing & antivirus
+
+- **Share by download link, not email.** Gmail and Outlook scan attachments and will **strip or reject**
+  these files (they see the launch command and fake exe). Give your peer the GitHub repo and have them
+  use **Code &rarr; Download ZIP**, or the per-file **Download raw file** button.
+- **The browser will NOT block the PDF download itself.** Browsers don't look inside PDFs — that's the
+  whole gap PDF Guard fills. On the LEFT (no extension) all files download normally.
+- **Antivirus may quarantine them on download.** Windows Defender can flag the launch/exe patterns. That
+  is expected and a good talking point. If it blocks the demo, add a temporary Defender exclusion for the
+  download folder before the demo and remove it afterwards.
+- **The visible effects need Adobe Reader.** The file-drop, Calculator and pop-ups only run in Adobe
+  Reader (which prompts first). Edge/Chrome's built-in viewer won't run them; the phishing page shows everywhere.
+
 ## Honest limits (and why these are safe)
 - The Calculator file uses the real `/Launch` technique, which Adobe **prompts** for — the viewer must click Allow. A PDF can no longer silently auto-run a real `.exe`; Adobe removed that.
 - The exploit file carries exploit **fingerprints** only — there is no working exploit, so it harms nothing.
