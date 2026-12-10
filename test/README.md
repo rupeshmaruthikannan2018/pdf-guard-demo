@@ -47,7 +47,7 @@ Optional finish: on the RIGHT warning tab, click **Clean a copy** → the cleane
 
 ## Notes so the demo doesn't trip
 - **Delete old copies** of these files from Downloads before you start, or the browser renames them `(1)`.
-- The Calculator and the pop-up only appear in **Adobe Reader**; Edge/Chrome's built-in viewer won't run them. The phishing page shows everywhere.
+- The Calculator and the file-drop only happen in **Adobe Reader**, and only if it allows the launch (recent, fully-patched Adobe often blocks it — then nothing visible happens). Edge/Chrome's built-in viewer never runs them. The phishing page shows everywhere.
 - Your antivirus may flag these on download — that's expected, and a good talking point ("even these inert samples look dangerous").
 
 ## Sharing & antivirus
@@ -60,8 +60,9 @@ Optional finish: on the RIGHT warning tab, click **Clean a copy** → the cleane
 - **Antivirus may quarantine them on download.** Windows Defender can flag the launch/exe patterns. That
   is expected and a good talking point. If it blocks the demo, add a temporary Defender exclusion for the
   download folder before the demo and remove it afterwards.
-- **The visible effects need Adobe Reader.** The file-drop, Calculator and pop-ups only run in Adobe
-  Reader (which prompts first). Edge/Chrome's built-in viewer won't run them; the phishing page shows everywhere.
+- **The visible effects need Adobe Reader and depend on it allowing the launch.** The file-drop and
+  Calculator only run in Adobe Reader, which prompts first and, if fully patched, may block them entirely.
+  Don't rely on them; the phishing page and PDF Guard's own detection work regardless.
 
 ## Honest limits (and why these are safe)
 - The Calculator file uses the real `/Launch` technique, which Adobe **prompts** for — the viewer must click Allow. A PDF can no longer silently auto-run a real `.exe`; Adobe removed that.
